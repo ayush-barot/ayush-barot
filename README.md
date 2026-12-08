@@ -133,6 +133,7 @@ A full-stack customer support application designed to automate customer assistan
 - Docker-based deployment on Render with Neon PostgreSQL
 
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayush-barot/supportflow-ai)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-009688?style=for-the-badge&logo=googlechrome&logoColor=white)](https://supportflow-ai-0mn0.onrender.com/)
 
 ---
 
