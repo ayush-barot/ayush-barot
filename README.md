@@ -65,6 +65,11 @@ I enjoy building RESTful APIs, database-driven applications, and practical softw
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
+### AI & Data Processing
+
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
 ### Tools, Testing & Deployment
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -72,8 +77,10 @@ I enjoy building RESTful APIs, database-driven applications, and practical softw
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
 
 ---
 
@@ -88,20 +95,25 @@ A full-stack e-commerce application featuring a responsive storefront, secure au
 **Key Features:**
 
 - 11 REST API endpoints
+- Responsive storefront with 6 products across 3 categories
 - 7 relational database tables
-- JWT authentication and role-based access control
+- JWT authentication, scrypt password hashing, and 2 access roles
+- Order management with 4 lifecycle stages
 - Transactional checkout with row-level locking
 - Stock validation and duplicate order prevention
-- Automated integration testing and GitHub Actions CI/CD
+- 3 automated integration tests using Pytest
+- GitHub Actions CI/CD
 - Docker-based deployment on Render
+- Interactive Swagger API documentation
 
-[Source Code](https://github.com/ayush-barot/fieldnotes-commerce) | [Live Demo](https://fieldnotes-store-m7ky.onrender.com/)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayush-barot/fieldnotes-commerce)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-009688?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fieldnotes-store-m7ky.onrender.com/)
 
 ---
 
 ### 🤖 SupportFlow AI – Customer Support Management System
 
-A full-stack customer support application designed to automate customer assistance, support ticket management, and knowledge-based chatbot interactions.
+A full-stack customer support application designed to automate customer assistance, support ticket management, knowledge-based chatbot interactions, and support analytics.
 
 **Tech Stack:** Python, FastAPI, PostgreSQL, SQLAlchemy, React, TypeScript, OpenAI API, JWT, Pytest, Docker
 
@@ -109,18 +121,24 @@ A full-stack customer support application designed to automate customer assistan
 
 - 20 RESTful API endpoints
 - 6 relational database models
-- JWT authentication and role-based authorization
+- JWT authentication and 2 role-based access levels
+- Secure password hashing
 - Automated support ticket generation
 - 3 ticket lifecycle stages and 4 priority levels
-- Knowledge-based chatbot with optional OpenAI integration
+- Two-way communication between customers and support agents
+- Automatic data synchronization at 8-second intervals
+- Knowledge-based chatbot with optional OpenAI API integration
 - Automated testing using Pytest and Playwright
-- GitHub Actions CI/CD and Docker-based deployment
+- GitHub Actions CI/CD
+- Docker-based deployment on Render with Neon PostgreSQL
+
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayush-barot/supportflow-ai)
 
 ---
 
 ### 💰 Personal Expense Management System
 
-A personal finance backend application for managing income, expenses, budgets, and financial analytics.
+A personal finance backend application for managing income, expenses, budgets, and financial analytics through structured RESTful APIs.
 
 **Status:** In Development
 
@@ -130,11 +148,15 @@ A personal finance backend application for managing income, expenses, budgets, a
 
 - Income and expense management
 - Category-wise transaction tracking
+- Relational database design
 - Monthly budget management
-- Budget threshold alerts
+- Automated budget threshold alerts
 - Financial analytics using Pandas
+- Income-versus-expense comparisons
 - CSV import and export
+- Date-range filtering and transaction history
 - Monthly financial reports
+- Automated API testing
 
 ---
 
@@ -158,7 +180,9 @@ A personal finance backend application for managing income, expenses, budgets, a
 - Backend Software Development
 - REST API Design
 - Relational Database Design
+- Authentication and Authorization
 - API Testing and Deployment
+- AI-Powered Application Development
 
 ---
 
