@@ -6,6 +6,12 @@ Python & Backend Development | B.Tech CSE Student
 </h3>
 
 <p align="center">
+  <a href="https://aayush-portfolio-omega-lake.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-172C40?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://aayush-portfolio-omega-lake.vercel.app/aayush_resume-main.pdf">
+    <img src="https://img.shields.io/badge/Resume-196C67?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/>
+  </a>
   <a href="https://www.linkedin.com/in/aayushbarott/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
@@ -21,13 +27,13 @@ Python & Backend Development | B.Tech CSE Student
 
 ## 👨‍💻 About Me
 
-I am a B.Tech Computer Science and Engineering student at J.G. University, Ahmedabad, focused on Python programming and backend software development.
+I am a B.Tech Computer Science and Engineering student at J.G. University, Ahmedabad, with hands-on experience in Python, backend engineering, and full-stack application development.
 
-I enjoy building RESTful APIs, database-driven applications, and practical software solutions using modern backend technologies.
+I build RESTful APIs, relational database architectures, secure authentication systems, AI-integrated applications, and financial analytics platforms using FastAPI, PostgreSQL, SQLAlchemy, React, and TypeScript. My projects incorporate automated testing, Pandas analytics, Docker, cloud deployment, and CI/CD.
 
 - 🎓 B.Tech Computer Science & Engineering | 2027
 - 💻 Interested in Python and Backend Development
-- 🌱 Strengthening my skills in FastAPI, PostgreSQL, and backend architecture
+- 🌱 Building and deploying applications with FastAPI, PostgreSQL, and React
 - 🚀 Building real-world applications and AI-powered solutions
 - 💼 Open to Software Engineer, Python Developer, and Backend Developer opportunities
 - 📍 Ahmedabad, India
@@ -52,10 +58,18 @@ I enjoy building RESTful APIs, database-driven applications, and practical softw
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
 
+![Alembic](https://img.shields.io/badge/Alembic-444444?style=for-the-badge)
+![Argon2](https://img.shields.io/badge/Argon2-285B89?style=for-the-badge)
+![scrypt](https://img.shields.io/badge/scrypt-285B89?style=for-the-badge)
+
+**Security:** Role-based access control, password hashing, JWT authentication
+
 ### Databases
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Database engineering:** SQL queries, joins, normalization, ACID transactions, row-level locking
 
 ### Web Technologies
 
@@ -81,6 +95,9 @@ I enjoy building RESTful APIs, database-driven applications, and practical softw
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
+
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black)
 
 ---
 
@@ -111,6 +128,30 @@ A full-stack e-commerce application featuring a responsive storefront, secure au
 
 ---
 
+### 💰 FinTrack – Personal Expense & Budget Management System
+
+A deployed full-stack personal finance application for income and expense tracking, monthly budgeting, financial analytics, and CSV reporting.
+
+**Tech Stack:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Pandas, React, TypeScript, Pydantic, JWT, Pytest, Playwright, Docker
+
+**Key Features:**
+
+- 28 REST API endpoints, including health checks
+- 4 relational database models and 11 predefined transaction categories
+- JWT authentication, Argon2 password hashing, and Alembic migrations
+- Monthly budgets with yellow warnings at 80% and red indicators at 100% utilization or above
+- Pandas-based financial analytics, income-versus-expense comparisons, and category-wise spending analysis
+- Interactive React and TypeScript dashboard with date filtering and CSV import/export
+- Passing backend Pytest and Playwright browser CI jobs
+- Production deployment on Vercel, Render, and Neon PostgreSQL
+
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayush-barot/fintrack-expense-management)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-009688?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fintrack-expense-management.vercel.app)
+[![API Docs](https://img.shields.io/badge/API_Docs-285B89?style=for-the-badge&logo=fastapi&logoColor=white)](https://fintrack-expense-management-s9kr.onrender.com/docs)
+[Successful CI run](https://github.com/ayush-barot/fintrack-expense-management/actions/runs/48159818399)
+
+---
+
 ### 🤖 SupportFlow AI – Customer Support Management System
 
 A full-stack customer support application designed to automate customer assistance, support ticket management, knowledge-based chatbot interactions, and support analytics.
@@ -136,28 +177,6 @@ A full-stack customer support application designed to automate customer assistan
 [![Live Demo](https://img.shields.io/badge/Live_Demo-009688?style=for-the-badge&logo=googlechrome&logoColor=white)](https://supportflow-ai-0mn0.onrender.com/)
 
 ---
-
-### 💰 Personal Expense Management System
-
-A personal finance backend application for managing income, expenses, budgets, and financial analytics through structured RESTful APIs.
-
-**Status:** In Development
-
-**Tech Stack:** Python, FastAPI, PostgreSQL, SQLAlchemy, Pandas, Pydantic, Pytest
-
-**Planned Features:**
-
-- Income and expense management
-- Category-wise transaction tracking
-- Relational database design
-- Monthly budget management
-- Automated budget threshold alerts
-- Financial analytics using Pandas
-- Income-versus-expense comparisons
-- CSV import and export
-- Date-range filtering and transaction history
-- Monthly financial reports
-- Automated API testing
 
 ---
 
@@ -189,6 +208,8 @@ A personal finance backend application for managing income, expenses, budgets, a
 
 ## 🤝 Connect With Me
 
+- **Portfolio:** [Aayush Barot – Portfolio](https://aayush-portfolio-omega-lake.vercel.app)
+- **Resume:** [View PDF](https://aayush-portfolio-omega-lake.vercel.app/aayush_resume-main.pdf)
 - **LinkedIn:** [Aayush Barot](https://www.linkedin.com/in/aayushbarott/)
 - **Email:** [aayush150706@gmail.com](mailto:aayush150706@gmail.com)
 - **GitHub:** [ayush-barot](https://github.com/ayush-barot)
